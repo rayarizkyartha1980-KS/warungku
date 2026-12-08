@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARUNGKU - Pengguna</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+
+<!-- ================= BERANDA ================= -->
+<section class="screen default" id="beranda">
+  <div class="topbar">
+    <a class="brand" href="index.html"><span class="logo">🏪</span>WARUNGKU</a>
+    <div class="avatar">🙂</div>
+  </div>
+  <p class="hello">Halo, Pengguna<b>Selamat Datang!</b></p>
+  <label class="search">🔍 <input type="search" placeholder="Cari makanan atau minuman"></label>
+  <div class="cats">
+    <a class="cat" href="#menu"><span>🍛</span>Nasi</a>
+    <a class="cat" href="#menu"><span>🍜</span>Mie</a>
+    <a class="cat" href="#menu"><span>🍗</span>Ayam</a>
+    <a class="cat" href="#menu"><span>🧋</span>Minuman</a>
+    <a class="cat" href="#menu"><span>🍞</span>Camilan</a>
+  </div>
+  <h2 class="section-title">Menu Favorit</h2>
+  <div class="grid" data-menu="grid" data-href="#keranjang"></div>
+  <nav class="nav">
+    <a href="#beranda" class="active"><span>🏠</span>Beranda</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#keranjang"><span>🛒</span>Keranjang</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#profil"><span>👤</span>Profil</a>
+  </nav>
+</section>
+
+<!-- ================= MENU ================= -->
+<section class="screen" id="menu">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Daftar Menu</span><span style="width:36px"></span></div>
+  <label class="search">🔍 <input type="search" placeholder="Cari menu"></label>
+  <div data-menu="list" data-href="#keranjang"></div>
+  <nav class="nav">
+    <a href="#beranda"><span>🏠</span>Beranda</a>
+    <a href="#menu" class="active"><span>🍽️</span>Menu</a>
+    <a href="#keranjang"><span>🛒</span>Keranjang</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#profil"><span>👤</span>Profil</a>
+  </nav>
+</section>
+
+<!-- ================= KERANJANG / DETAIL PESANAN ================= -->
+<section class="screen" id="keranjang">
+  <div class="topbar"><a class="back" href="#menu">‹</a><span class="title">Detail Pesanan</span><span style="width:36px"></span></div>
+  <div class="card"><div class="row"><div class="thumb" data-thumb="nasi-goreng">🍛</div><div class="info"><b>Nasi Goreng</b><small>Rp15.000</small></div><div class="qty"><i>−</i>2<i>+</i></div></div></div>
+  <div class="card"><div class="row"><div class="thumb" data-thumb="ayam-geprek">🍗</div><div class="info"><b>Ayam Geprek</b><small>Rp18.000</small></div><div class="qty"><i>−</i>1<i>+</i></div></div></div>
+  <div class="card"><div class="row"><div class="thumb" data-thumb="es-teh">🧋</div><div class="info"><b>Es Teh Manis</b><small>Rp5.000</small></div><div class="qty"><i>−</i>2<i>+</i></div></div></div>
+  <input class="field" type="text" placeholder="Catatan untuk penjual (opsional)">
+  <div class="card soft">
+    <div class="sum"><span>Subtotal</span><span>Rp58.000</span></div>
+    <div class="sum"><span>Biaya layanan</span><span>Rp2.000</span></div>
+    <div class="sum total"><span>Total</span><span>Rp60.000</span></div>
+  </div>
+  <a class="btn" href="#konfirmasi">Bayar Sekarang</a>
+  <nav class="nav">
+    <a href="#beranda"><span>🏠</span>Beranda</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#keranjang" class="active"><span>🛒</span>Keranjang</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#profil"><span>👤</span>Profil</a>
+  </nav>
+</section>
+
+<!-- ================= DIALOG KONFIRMASI ================= -->
+<section class="screen" id="konfirmasi">
+  <div class="modal"><div class="box">
+    <h3>Apakah anda yakin?</h3>
+    <p>Pesanan akan diproses setelah pembayaran dikonfirmasi.</p>
+    <div class="btn-row"><a class="btn ghost" href="#keranjang">Batal</a><a class="btn" href="#sukses">Konfirmasi</a></div>
+  </div></div>
+</section>
+
+<!-- ================= PEMBAYARAN BERHASIL ================= -->
+<section class="screen" id="sukses">
+  <div class="success">
+    <div class="check">✓</div>
+    <h2>Payment Successful</h2>
+    <div class="card receipt">
+      <div class="sum"><span>No. Pesanan</span><b>#010</b></div>
+      <div class="sum"><span>Tanggal</span><span>08 Des 2026</span></div>
+      <div class="sum"><span>Metode</span><span>Tunai / QRIS</span></div>
+      <div class="sum"><span>Status</span><span class="badge ok">Lunas</span></div>
+      <div class="sum total"><span>Total</span><span>Rp60.000</span></div>
+    </div>
+    <a class="btn" href="#pesanan">Lihat Status Pesanan</a>
+  </div>
+</section>
+
+<!-- ================= STATUS PESANAN ================= -->
+<section class="screen" id="pesanan">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Status Pesanan</span><span style="width:36px"></span></div>
+  <div class="card blue">
+    <p class="order-sub">Nomor Pesanan</p>
+    <p class="order-no">#010</p>
+    <p class="order-sub">Estimasi 10–15 menit</p>
+    <div class="steps">
+      <div class="on"><span>🧾</span>Diterima</div>
+      <div><span>👨‍🍳</span>Dimasak</div>
+      <div><span>🛎️</span>Siap</div>
+      <div><span>✅</span>Selesai</div>
+    </div>
+  </div>
+  <h2 class="section-title">Rincian</h2>
+  <div class="card">
+    <div class="sum"><span>2× Nasi Goreng</span><span>Rp30.000</span></div>
+    <div class="sum"><span>1× Ayam Geprek</span><span>Rp18.000</span></div>
+    <div class="sum"><span>2× Es Teh Manis</span><span>Rp10.000</span></div>
+    <div class="sum total"><span>Total</span><span>Rp60.000</span></div>
+  </div>
+  <nav class="nav">
+    <a href="#beranda"><span>🏠</span>Beranda</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#keranjang"><span>🛒</span>Keranjang</a>
+    <a href="#pesanan" class="active"><span>🧾</span>Pesanan</a>
+    <a href="#profil"><span>👤</span>Profil</a>
+  </nav>
+</section>
+
+<!-- ================= PROFIL ================= -->
+<section class="screen" id="profil">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Profil</span><span style="width:36px"></span></div>
+  <div class="card blue" style="text-align:center">
+    <div class="avatar" style="width:72px;height:72px;font-size:36px;margin:0 auto 8px;background:#fff">🙂</div>
+    <b>Pengguna Warungku</b><p class="order-sub">pengguna@warungku.id</p>
+  </div>
+  <div class="card">
+    <div class="sum"><span>No. HP</span><span>0812-3456-7890</span></div>
+    <div class="sum"><span>Alamat</span><span>Jakarta</span></div>
+    <div class="sum"><span>Total Pesanan</span><span>12</span></div>
+  </div>
+  <h2 class="section-title">Pesanan Favorit</h2>
+  <div class="row" style="gap:10px">
+    <div class="thumb" style="width:64px;height:64px;font-size:34px" data-thumb="nasi-goreng">🍛</div>
+    <div class="thumb" style="width:64px;height:64px;font-size:34px" data-thumb="mie-ayam">🍜</div>
+    <div class="thumb" style="width:64px;height:64px;font-size:34px" data-thumb="es-teh">🧋</div>
+  </div>
+  <a class="menu-btn" href="#pesanan" style="margin-top:14px"><span>🧾</span>Riwayat Pesanan</a>
+  <a class="btn ghost" href="index.html">Keluar</a>
+  <nav class="nav">
+    <a href="#beranda"><span>🏠</span>Beranda</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#keranjang"><span>🛒</span>Keranjang</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#profil" class="active"><span>👤</span>Profil</a>
+  </nav>
+</section>
+
+</main>
+<script src="warungku.js"></script>
+</body>
+</html>

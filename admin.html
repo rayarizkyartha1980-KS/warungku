@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARUNGKU - Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+
+<!-- ================= DASHBOARD ================= -->
+<section class="screen default" id="beranda">
+  <div class="topbar">
+    <a class="brand" href="index.html"><span class="logo">🏪</span>WARUNGKU</a>
+    <div class="avatar">🛠️</div>
+  </div>
+  <p class="hello">Halo, Admin<b>Selamat Datang!</b></p>
+  <div class="stats" style="margin-top:12px">
+    <div class="stat"><small>Pendapatan bulan ini</small><b>Rp12,4 jt</b></div>
+    <div class="stat"><small>Pengeluaran</small><b>Rp4,1 jt</b></div>
+    <div class="stat"><small>Total pesanan</small><b>412</b></div>
+    <div class="stat"><small>Menu aktif</small><b data-menu-count>18</b></div>
+  </div>
+  <h2 class="section-title">Penjualan Mingguan</h2>
+  <div class="chart-wrap">
+    <div class="chart">
+      <div style="height:45%" data-d="Sen"></div>
+      <div style="height:62%" data-d="Sel"></div>
+      <div style="height:50%" data-d="Rab"></div>
+      <div style="height:78%" data-d="Kam"></div>
+      <div style="height:90%" data-d="Jum"></div>
+      <div style="height:100%" data-d="Sab"></div>
+      <div style="height:70%" data-d="Min"></div>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="#beranda" class="active"><span>📊</span>Dashboard</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#laporan"><span>📈</span>Laporan</a>
+    <a href="#akun"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+<!-- ================= DATA MENU ================= -->
+<section class="screen" id="menu">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Data Menu</span><span style="width:36px"></span></div>
+  <form id="formMenu">
+    <label class="upload"><span id="fPreview">📷 Ketuk untuk pilih foto</span><input type="file" id="fFoto" accept="image/*" hidden></label>
+    <input class="field" id="fNama" type="text" placeholder="Nama menu baru" required>
+    <input class="field" id="fHarga" type="number" min="1" placeholder="Harga (Rp)" required>
+    <button class="btn" type="submit" style="margin-bottom:14px">Tambah Menu</button>
+  </form>
+  <div data-menu="admin"></div>
+  <nav class="nav">
+    <a href="#beranda"><span>📊</span>Dashboard</a>
+    <a href="#menu" class="active"><span>🍽️</span>Menu</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#laporan"><span>📈</span>Laporan</a>
+    <a href="#akun"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+<!-- ================= PESANAN ================= -->
+<section class="screen" id="pesanan">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Semua Pesanan</span><span style="width:36px"></span></div>
+  <div class="card blue">
+    <p class="order-sub">Pesanan Terbaru</p>
+    <p class="order-no">#010</p>
+    <p class="order-sub">Rp60.000 · Lunas</p>
+  </div>
+  <div class="card"><div class="row"><div class="info"><b>#009</b><small>3 item · Rp45.000</small></div><span class="badge ok">Selesai</span></div></div>
+  <div class="card"><div class="row"><div class="info"><b>#008</b><small>1 item · Rp12.000</small></div><span class="badge ok">Selesai</span></div></div>
+  <div class="card"><div class="row"><div class="info"><b>#011</b><small>2 item · Rp27.000</small></div><span class="badge">Dimasak</span></div></div>
+  <nav class="nav">
+    <a href="#beranda"><span>📊</span>Dashboard</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#pesanan" class="active"><span>🧾</span>Pesanan</a>
+    <a href="#laporan"><span>📈</span>Laporan</a>
+    <a href="#akun"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+<!-- ================= LAPORAN & PENGELUARAN ================= -->
+<section class="screen" id="laporan">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Laporan</span><span style="width:36px"></span></div>
+  <div class="card soft">
+    <div class="sum"><span>Pendapatan</span><span>Rp12.400.000</span></div>
+    <div class="sum"><span>Pengeluaran</span><span>Rp4.100.000</span></div>
+    <div class="sum total"><span>Laba Bersih</span><span>Rp8.300.000</span></div>
+  </div>
+  <h2 class="section-title">Pengeluaran</h2>
+  <div class="card"><div class="sum"><span>Bahan baku</span><span>Rp2.800.000</span></div><div class="sum"><span>Gas &amp; listrik</span><span>Rp900.000</span></div><div class="sum"><span>Lain-lain</span><span>Rp400.000</span></div></div>
+  <div class="note">Catatan: stok ayam menipis, segera belanja untuk minggu depan.</div>
+  <nav class="nav">
+    <a href="#beranda"><span>📊</span>Dashboard</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#laporan" class="active"><span>📈</span>Laporan</a>
+    <a href="#akun"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+<!-- ================= AKUN ADMIN ================= -->
+<section class="screen" id="akun">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Akun Admin</span><span style="width:36px"></span></div>
+  <div class="card blue row">
+    <div class="avatar" style="background:#fff">👤</div>
+    <div class="info"><b>Admin Warungku</b><small style="color:#fff;opacity:.9">admin@warungku.id</small></div>
+  </div>
+  <a class="menu-btn" href="#menu"><span>🍽️</span>Data Menu</a>
+  <a class="menu-btn" href="#laporan"><span>💸</span>Pengeluaran</a>
+  <div class="note">Catatan admin: periksa stok dan harga menu setiap hari Senin.</div>
+  <div class="btn-row">
+    <a class="btn light" href="#laporan">Laporan</a>
+    <a class="btn light" href="#pesanan">Tanggapan</a>
+    <a class="btn light" href="#akun">Setelan</a>
+  </div>
+  <a class="btn ghost" href="index.html" style="margin-top:12px">Keluar</a>
+  <nav class="nav">
+    <a href="#beranda"><span>📊</span>Dashboard</a>
+    <a href="#menu"><span>🍽️</span>Menu</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#laporan"><span>📈</span>Laporan</a>
+    <a href="#akun" class="active"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+</main>
+<script src="warungku.js"></script>
+</body>
+</html>

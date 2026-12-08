@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARUNGKU - Kasir</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+
+<!-- ================= BERANDA KASIR ================= -->
+<section class="screen default" id="beranda">
+  <div class="topbar">
+    <a class="brand" href="index.html"><span class="logo">🏪</span>WARUNGKU</a>
+    <div class="avatar">💳</div>
+  </div>
+  <p class="hello">Halo, Kasir<b>Selamat Bekerja!</b></p>
+  <div class="stats" style="margin-top:12px">
+    <div class="stat"><small>Transaksi hari ini</small><b>24</b></div>
+    <div class="stat"><small>Pendapatan</small><b>Rp720.000</b></div>
+  </div>
+  <label class="search">🔍 <input type="search" placeholder="Cari produk"></label>
+  <h2 class="section-title">Pilih Produk</h2>
+  <div class="grid" data-menu="grid" data-href="#transaksi"></div>
+  <nav class="nav">
+    <a href="#beranda" class="active"><span>🏠</span>Beranda</a>
+    <a href="#transaksi"><span>🧮</span>Transaksi</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#akun"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+<!-- ================= TRANSAKSI ================= -->
+<section class="screen" id="transaksi">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Detail Transaksi</span><span style="width:36px"></span></div>
+  <div class="card"><div class="row"><div class="thumb" data-thumb="nasi-goreng">🍛</div><div class="info"><b>Nasi Goreng</b><small>Rp15.000</small></div><div class="qty"><i>−</i>2<i>+</i></div></div></div>
+  <div class="card"><div class="row"><div class="thumb" data-thumb="ayam-geprek">🍗</div><div class="info"><b>Ayam Geprek</b><small>Rp18.000</small></div><div class="qty"><i>−</i>1<i>+</i></div></div></div>
+  <div class="card"><div class="row"><div class="thumb" data-thumb="es-teh">🧋</div><div class="info"><b>Es Teh Manis</b><small>Rp5.000</small></div><div class="qty"><i>−</i>2<i>+</i></div></div></div>
+  <input class="field" type="number" placeholder="Uang diterima (Rp)">
+  <div class="card soft">
+    <div class="sum"><span>Subtotal</span><span>Rp58.000</span></div>
+    <div class="sum"><span>Biaya layanan</span><span>Rp2.000</span></div>
+    <div class="sum total"><span>Total</span><span>Rp60.000</span></div>
+  </div>
+  <a class="btn" href="#konfirmasi">Proses Pembayaran</a>
+  <nav class="nav">
+    <a href="#beranda"><span>🏠</span>Beranda</a>
+    <a href="#transaksi" class="active"><span>🧮</span>Transaksi</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#akun"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+<!-- ================= DIALOG KONFIRMASI ================= -->
+<section class="screen" id="konfirmasi">
+  <div class="modal"><div class="box">
+    <h3>Apakah anda yakin?</h3>
+    <p>Transaksi akan disimpan dan struk dibuat.</p>
+    <div class="btn-row"><a class="btn ghost" href="#transaksi">Batal</a><a class="btn" href="#sukses">Konfirmasi</a></div>
+  </div></div>
+</section>
+
+<!-- ================= PEMBAYARAN BERHASIL ================= -->
+<section class="screen" id="sukses">
+  <div class="success">
+    <div class="check">✓</div>
+    <h2>Payment Successful</h2>
+    <div class="card receipt">
+      <div class="sum"><span>No. Pesanan</span><b>#010</b></div>
+      <div class="sum"><span>Kasir</span><span>Kasir 1</span></div>
+      <div class="sum"><span>Total</span><span>Rp60.000</span></div>
+      <div class="sum"><span>Tunai</span><span>Rp100.000</span></div>
+      <div class="sum total"><span>Kembalian</span><span>Rp40.000</span></div>
+    </div>
+    <a class="btn" href="#pesanan">Lihat Pesanan</a>
+  </div>
+</section>
+
+<!-- ================= PESANAN MASUK ================= -->
+<section class="screen" id="pesanan">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Pesanan Masuk</span><span style="width:36px"></span></div>
+  <div class="card blue">
+    <p class="order-sub">Nomor Pesanan</p>
+    <p class="order-no">#010</p>
+    <div class="steps">
+      <div class="on"><span>🧾</span>Diterima</div>
+      <div><span>👨‍🍳</span>Dimasak</div>
+      <div><span>🛎️</span>Siap</div>
+      <div><span>✅</span>Selesai</div>
+    </div>
+  </div>
+  <div class="card"><div class="row"><div class="info"><b>#009</b><small>3 item · Rp45.000</small></div><span class="badge ok">Selesai</span></div></div>
+  <div class="card"><div class="row"><div class="info"><b>#008</b><small>1 item · Rp12.000</small></div><span class="badge ok">Selesai</span></div></div>
+  <div class="card"><div class="row"><div class="info"><b>#011</b><small>2 item · Rp27.000</small></div><span class="badge">Dimasak</span></div></div>
+  <nav class="nav">
+    <a href="#beranda"><span>🏠</span>Beranda</a>
+    <a href="#transaksi"><span>🧮</span>Transaksi</a>
+    <a href="#pesanan" class="active"><span>🧾</span>Pesanan</a>
+    <a href="#akun"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+<!-- ================= AKUN KASIR ================= -->
+<section class="screen" id="akun">
+  <div class="topbar"><a class="back" href="#beranda">‹</a><span class="title">Akun Kasir</span><span style="width:36px"></span></div>
+  <div class="card blue row">
+    <div class="avatar" style="background:#fff">👤</div>
+    <div class="info"><b>Kasir 1</b><small style="color:#fff;opacity:.9">kasir@warungku.id</small></div>
+  </div>
+  <a class="menu-btn" href="#beranda"><span>➕</span>Tambahkan Produk</a>
+  <a class="menu-btn" href="#pesanan"><span>🧾</span>Riwayat Struk</a>
+  <div class="grid" style="margin:14px 0">
+    <a class="btn light" href="#beranda">Buka Kas</a>
+    <a class="btn light" href="#pesanan">Laporan</a>
+    <a class="btn light" href="#transaksi">Bantuan</a>
+    <a class="btn light" href="index.html">Keluar</a>
+  </div>
+  <nav class="nav">
+    <a href="#beranda"><span>🏠</span>Beranda</a>
+    <a href="#transaksi"><span>🧮</span>Transaksi</a>
+    <a href="#pesanan"><span>🧾</span>Pesanan</a>
+    <a href="#akun" class="active"><span>👤</span>Akun</a>
+  </nav>
+</section>
+
+</main>
+<script src="warungku.js"></script>
+</body>
+</html>
